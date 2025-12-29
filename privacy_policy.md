@@ -23,4 +23,4 @@ Health+Util respects your privacy. This Privacy Policy explains how we collect, 
 - This app is **not intended for children under 13**.
 
 ## Contact
-If you have any questions, contact us at: nifrasafrin.com
+If you have any questions, contact us at: nifrasafrin@gmail.com
